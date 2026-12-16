@@ -14,23 +14,20 @@
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-<svg class="grain" aria-hidden="true" focusable="false">
-  <filter id="grain">
-    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
-  </filter>
-  <rect width="100%" height="100%" filter="url(#grain)"/>
-</svg>
 <div class="wrap page-404">
-  <img class="logo-404" src="/assets/logo.webp" alt="O21" width="420" height="285">
-  <p class="wordmark">OLLY21R</p>
-  <p class="who">Olly Robinson</p>
-  <h1 class="miss">404</h1>
+  <header class="identity">
+    <div class="avatar-wrap">
+      <img class="avatar" src="/assets/avatar.webp" width="256" height="256" alt="">
+    </div>
+    <div>
+      <p class="handle">olly21r</p>
+      <h1>404</h1>
+    </div>
+  </header>
   <p class="tagline">This page isn't here.</p>
-  <a class="tile tile-twitch" href="/">
-    <span class="tile-face">
-      <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5"/><path d="M7 10.5V20h10v-9.5"/></svg></span>
-      <span class="tile-name">Back to links</span>
-    </span>
+  <a class="link link-primary" href="/">
+    <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5"/><path d="M7 10.5V20h10v-9.5"/></svg></span>
+    <span class="link-label">Back to links</span>
   </a>
 </div>
 </body>
