@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://or21.uk/sitemap.xml
